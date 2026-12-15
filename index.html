@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAWAII ANIME | Anime Streetwear</title>
+
+<style>
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body {
+ font-family:Arial, sans-serif;
+ background:#101216;
+ color:white;
+}
+
+header {
+ background:#090b0f;
+ padding:22px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ border-bottom:2px solid #e63946;
+}
+
+.logo {
+ font-size:27px;
+ font-weight:900;
+ letter-spacing:2px;
+}
+
+.logo span {
+ color:#e63946;
+}
+
+nav a {
+ color:white;
+ text-decoration:none;
+ margin:10px;
+ font-size:14px;
+ font-weight:bold;
+}
+
+nav a:hover {
+ color:#e63946;
+}
+
+.hero {
+ min-height:480px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ padding:70px 9%;
+ background:
+ linear-gradient(90deg,#090b0f 25%,#090b0f99),
+ url("https://placehold.co/1600x800/171b25/ffffff?text=ANIME+STREETWEAR")
+ center/cover;
+}
+
+.hero h1 {
+ font-size:clamp(35px,6vw,65px);
+ max-width:700px;
+ font-weight:900;
+}
+
+.hero h1 span {
+ color:#e63946;
+}
+
+.hero p {
+ color:#c2c5cb;
+ font-size:18px;
+ margin:20px 0;
+}
+
+.btn {
+ display:inline-block;
+ background:#e63946;
+ color:white;
+ padding:15px 28px;
+ border:none;
+ text-decoration:none;
+ font-weight:bold;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.btn:hover {
+ background:white;
+ color:#101216;
+}
+
+section {
+ padding:65px 8%;
+ text-align:center;
+}
+
+section h2 {
+ font-size:32px;
+ margin-bottom:35px;
+ text-transform:uppercase;
+}
+
+.productos {
+ display:grid;
+ grid-template-columns:
+ repeat(auto-fit,minmax(220px,1fr));
+ gap:25px;
+}
+
+.producto {
+ background:#1b1f27;
+ padding:18px;
+ border:1px solid #303640;
+ transition:.3s;
+}
+
+.producto:hover {
+ transform:translateY(-7px);
+ border-color:#e63946;
+}
+
+.producto img {
+ width:100%;
+ height:250px;
+ object-fit:cover;
+}
+
+.producto h3 {
+ margin:15px 0;
+}
+
+.precio {
+ color:#e63946;
+ font-size:20px;
+ font-weight:bold;
+ margin:12px;
+}
+
+.carrito {
+ background:#1b1f27;
+ border:1px solid #e63946;
+ padding:25px;
+ margin-top:35px;
+}
+
+.carrito p {
+ padding:8px;
+}
+
+.carrito button {
+ margin:5px;
+}
+
+.nosotros {
+ background:#191d25;
+}
+
+.nosotros p {
+ max-width:750px;
+ margin:auto;
+ line-height:1.8;
+ color:#bfc4cc;
+}
+
+footer {
+ background:#080a0e;
+ padding:35px;
+ text-align:center;
+ border-top:2px solid #e63946;
+ color:#aaa;
+}
+
+footer strong {
+ color:#e63946;
+}
+
+@media(max-width:600px) {
+ header {
+  justify-content:center;
+  gap:15px;
+ }
+ nav {
+  text-align:center;
+ }
+ nav a {
+  display:inline-block;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">KAWAII <span>ANIME.</span></div>
+
+<nav>
+<a href="#inicio">INICIO</a>
+<a href="#productos">CATÁLOGO</a>
+<a href="#nosotros">NOSOTROS</a>
+<a href="#contacto">CONTACTO</a>
+</nav>
+</header>
+
+<div class="hero" id="inicio">
+<h1>VISTE TU LADO <span>ANIME.</span></h1>
+<p>Streetwear japonés. Diseños exclusivos.
+Calidad premium para verdaderos fans.</p>
+<a href="#productos" class="btn">EXPLORAR COLECCIÓN</a>
+</div>
+
+<section id="productos">
+<h2>COLECCIÓN DESTACADA</h2>
+<div class="productos" id="catalogo"></div>
+
+<div class="carrito">
+<h2>🛒 MI CARRITO</h2>
+<div id="lista">Tu carrito está vacío.</div>
+<h3 id="total">TOTAL: $0 COP</h3>
+<br>
+<button class="btn" onclick="comprar()">
+REALIZAR PEDIDO
+</button>
+</div>
+</section>
+
+<section class="nosotros" id="nosotros">
+<h2>SOBRE KAWAII ANIME</h2>
+<p>
+Somos una marca dedicada a la moda inspirada
+en el anime japonés. Creamos una experiencia
+donde la cultura otaku se combina con el
+streetwear moderno, ofreciendo camisetas
+de alta calidad, diseños atractivos y comodidad.
+</p>
+</section>
+
+<section id="contacto">
+<h2>¿LISTO PARA TU NUEVO ESTILO?</h2>
+<p>Contáctanos y realiza tu pedido.</p>
+<br>
+<a class="btn"
+href="https://wa.me/573128850477"
+target="_blank">
+CONTACTAR POR WHATSAPP
+</a>
+</section>
+
+<footer>
+<h2>KAWAII <strong>ANIME.</strong></h2>
+<p>ANIME STREETWEAR | CALIDAD PREMIUM</p>
+<p>© 2026 Kawaii Anime. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+const productos = [
+{
+ nombre:"ANIME DARK",
+ precio:45000,
+ imagen:"https://placehold.co/400x400/171717/ffffff?text=ANIME+DARK"
+},
+{
+ nombre:"SAMURAI EDITION",
+ precio:50000,
+ imagen:"https://placehold.co/400x400/252525/e63946?text=SAMURAI"
+},
+{
+ nombre:"OTAKU STREET",
+ precio:55000,
+ imagen:"https://placehold.co/400x400/151c2b/ffffff?text=OTAKU"
+},
+{
+ nombre:"PREMIUM BLACK",
+ precio:60000,
+ imagen:"https://placehold.co/400x400/090909/aaaaaa?text=PREMIUM"
+}
+];
+
+let carrito=[];
+
+const dinero = n =>
+n.toLocaleString("es-CO");
+
+function mostrarProductos() {
+document.getElementById("catalogo").innerHTML =
+productos.map((p,i)=>`
+<div class="producto">
+<img src="${p.imagen}" alt="${p.nombre}">
+<h3>${p.nombre}</h3>
+<p class="precio">$${dinero(p.precio)} COP</p>
+<button class="btn" onclick="agregar(${i})">
+AGREGAR AL CARRITO
+</button>
+</div>
+`).join("");
+}
+
+function agregar(i) {
+carrito.push(productos[i]);
+mostrarCarrito();
+}
+
+function eliminar(i) {
+carrito.splice(i,1);
+mostrarCarrito();
+}
+
+function mostrarCarrito() {
+const lista=document.getElementById("lista");
+
+if(carrito.length===0) {
+lista.innerHTML="Tu carrito está vacío.";
+} else {
+lista.innerHTML=carrito.map((p,i)=>`
+<p>
+${p.nombre} - $${dinero(p.precio)}
+<button onclick="eliminar(${i})">❌</button>
+</p>
+`).join("");
+}
+
+const total=carrito.reduce((s,p)=>s+p.precio,0);
+
+document.getElementById("total").innerText=
+"TOTAL: $"+dinero(total)+" COP";
+}
+
+function comprar() {
+if(!carrito.length) {
+alert("Agrega productos al carrito.");
+return;
+}
+
+const detalle=carrito.map(p=>
+p.nombre+" - $"+dinero(p.precio)
+).join("\n");
+
+const total=carrito.reduce((s,p)=>s+p.precio,0);
+
+const mensaje=
+"Hola Kawaii Anime, quiero realizar este pedido:\n"+
+detalle+
+"\nTotal: $"+dinero(total)+" COP";
+
+window.open(
+"https://wa.me/573128850477?text="+
+encodeURIComponent(mensaje),
+"_blank"
+);
+}
+
+mostrarProductos();
+</script>
+
+</body>
+</html>
